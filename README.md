@@ -45,7 +45,7 @@ Customers can browse and buy tailoring & luggage accessories directly through de
 | :-: | :--- | :--- | :--- | :--- |
 | **1** | **TONI Brand Wire Zipper Runners**<br>*(Trolley luggage, duffle bags & ladies purses)* | **TONI BRAND** | • No. 5, 7, 8 (250 Pcs): **₹2,999**<br>• No. 10 (250 Pcs): **₹3,499** | Shehzad Alvi (`+91 97231 14370`) |
 | **2** | **Jeans Two-Part Metal Buttons**<br>*(Embossed metal cap + heavy-duty tack nails)* | **ROYAL ACCESSORIES** | 100 Pieces Complete Set: **₹599** *(MRP: ₹799)* | Shehzad Alvi (`+91 97231 14370`) |
-| **3** | **Premium Brass Metal Jeans Zippers**<br>*(5", 6", 7" Length options for trousers & denims)* | **ROYAL DENIM ACCESSORIES** | 50 Pieces Pouch Pack: **₹1,499** *(MRP: ₹1,899)* | Shehzad Alvi (`+91 97231 14370`) |
+| **3** | **Premium Brass Metal Jeans Zippers**<br>*(5", 6", 7" Length options for trousers & denims)* | **ROYAL DENIM ACCESSORIES** | 50 Pieces Pouch Pack: **₹999** *(MRP: ₹1,499)* | Shehzad Alvi (`+91 97231 14370`) |
 | **4** | **Heavy-Duty Jacket & Outerwear Zippers**<br>*(26" & 28" Brass Metal & Molded Fiber chains)* | **HEAVY-DUTY OUTERWEAR** | • Single Piece: **₹299**<br>• Wholesale 50 Pcs Pack: **₹2,999** | Shehzad Alvi (`+91 97231 14370`) |
 | **5** | **FabriBond Plus Vulcanized Repair Sheet + Velcro**<br>*(DIY no-sew thermal bonding paper + fastener pack)* | **FABRIBOND PLUS** | Retail Pack (5"×20" Sheet + Velcro): **₹99** *(+₹50 Delivery)* | **Direct Founder Desk** (`+91 83478 74084`) |
 | **6** | **Megibha Heavy-Duty Tailoring Elastic Rolls**<br>*(90 Foot rolls in 1", 1.5", 2", 2.5" Widths)* | **MEGIBHA** | 90 Foot Roll (White / Black): **₹999** *(MRP: ₹1,299)* | Shehzad Alvi (`+91 97231 14370`) |
