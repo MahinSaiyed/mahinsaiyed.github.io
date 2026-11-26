@@ -49,6 +49,7 @@ Customers can browse and buy tailoring & luggage accessories directly through de
 | **4** | **Heavy-Duty Jacket & Outerwear Zippers**<br>*(26" & 28" Brass Metal & Molded Fiber chains)* | **HEAVY-DUTY OUTERWEAR** | • Single Piece: **₹299**<br>• Wholesale 50 Pcs Pack: **₹2,999** | Shehzad Alvi (`+91 97231 14370`) |
 | **5** | **FabriBond Plus Vulcanized Repair Sheet + Velcro**<br>*(DIY no-sew thermal bonding paper + fastener pack)* | **FABRIBOND PLUS** | Retail Pack (5"×20" Sheet + Velcro): **₹99** *(+₹50 Delivery)* | **Direct Founder Desk** (`+91 83478 74084`) |
 | **6** | **Megibha Heavy-Duty Tailoring Elastic Rolls**<br>*(90 Foot rolls in 1", 1.5", 2", 2.5" Widths)* | **MEGIBHA** | 90 Foot Roll (White / Black): **₹999** *(MRP: ₹1,299)* | Shehzad Alvi (`+91 97231 14370`) |
+| **7** | **KANAM Brand 4-Part Snap Buttons for Jackets**<br>*(Four-part brass press studs in 3x3, 7x7 & 8x8)* | **KANAM BRAND** | • 1 Gross (144 Sets): **₹650**<br>• 5 Gross Bulk: **₹2,499** | Shehzad Alvi (`+91 97231 14370`) |
 
 ---
 
