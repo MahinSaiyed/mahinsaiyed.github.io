@@ -43,7 +43,7 @@ Customers can browse and buy tailoring & luggage accessories directly through de
 
 | # | Product Name | Brand | Pricing / Packaging | WhatsApp Routing |
 | :-: | :--- | :--- | :--- | :--- |
-| **1** | **TONI Brand Wire Zipper Runners**<br>*(Trolley luggage, duffle bags & ladies purses)* | **TONI BRAND** | • No. 5, 7, 8 (250 Pcs): **₹2,999**<br>• No. 10 (250 Pcs): **₹3,499** | Shehzad Alvi (`+91 97231 14370`) |
+| **1** | **TONI Brand Wire Zipper Runners**<br>*(Trolley luggage, duffle bags & ladies purses)* | **TONI BRAND** | • No. 8 (500 Pcs): **₹1,499**<br>• No. 5 (1,000 Pcs): **₹1,999**<br>• No. 10 (250 Pcs): **₹1,999**<br>• No. 7 (1,000 Pcs): **₹2,999** | Shehzad Alvi (`+91 97231 14370`) |
 | **2** | **Jeans Two-Part Metal Buttons**<br>*(Embossed metal cap + heavy-duty tack nails)* | **ROYAL ACCESSORIES** | 100 Pieces Complete Set: **₹599** *(MRP: ₹799)* | Shehzad Alvi (`+91 97231 14370`) |
 | **3** | **Premium Brass Metal Jeans Zippers**<br>*(5", 6", 7" Length options for trousers & denims)* | **ROYAL DENIM ACCESSORIES** | 50 Pieces Pouch Pack: **₹999** *(MRP: ₹1,499)* | Shehzad Alvi (`+91 97231 14370`) |
 | **4** | **Heavy-Duty Jacket & Outerwear Zippers**<br>*(26" & 28" Brass Metal & Molded Fiber chains)* | **HEAVY-DUTY OUTERWEAR** | • Single Piece: **₹299**<br>• Wholesale 50 Pcs Pack: **₹2,999** | Shehzad Alvi (`+91 97231 14370`) |

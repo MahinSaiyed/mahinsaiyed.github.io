@@ -1353,45 +1353,48 @@
         id: "sun-runners",
         brand: "TONI BRAND",
         title: "TONI Brand Wire Zipper Runners for Trolley Bags & Ladies Bags",
-        desc: "Heavy-duty original TONI brand metallic wire puller zipper sliders. Ideal for trolley luggage bags, duffle bags, ladies purses, and backpacks. Each pouch contains 250 pieces of high quality runners.",
+        desc: "Heavy-duty original TONI brand metallic wire puller zipper sliders. Ideal for trolley luggage bags, duffle bags, ladies purses, and backpacks. Available in bulk pouches of genuine factory quality runners.",
         image: "images/product-toni-runners.jpg",
-        basePrice: 2999,
-        mrp: 3500,
+        basePrice: 1499,
+        mrp: 2499,
         deliveryTagText: "🚚 + Delivery Charges",
         deliveryChargeText: "+ Delivery Charges",
         recipientNumber: "919723114370",
         recipientName: "Royal Stores (Shehzad Alvi)",
-        unitLabel: "Pouch(es) (250 Pcs each)",
+        unitLabel: "Pouch(es) / Bag(s)",
         selectors: [
           {
             id: "runnerSize",
-            label: "Select Runner Size (250 Pcs per pack)",
+            label: "Select Size & Packaging Option",
             options: [
-              { label: "5 Number Size (250 Pcs) – ₹2,999", value: "5 Number Size (250 Pcs)" },
-              { label: "7 Number Size (250 Pcs) – ₹2,999", value: "7 Number Size (250 Pcs)" },
-              { label: "8 Number Size (250 Pcs) – ₹2,999", value: "8 Number Size (250 Pcs)" },
-              { label: "10 Number Size (250 Pcs) – ₹3,499", value: "10 Number Size (250 Pcs)" }
+              { label: "8 Number Size (500 Pcs Pouch) – ₹1,499", value: "8 Number Size (500 Pcs)" },
+              { label: "5 Number Size (1,000 Pcs Pouch) – ₹1,999", value: "5 Number Size (1,000 Pcs)" },
+              { label: "10 Number Size (250 Pcs Pouch) – ₹1,999", value: "10 Number Size (250 Pcs)" },
+              { label: "7 Number Size (1,000 Pcs Pouch) – ₹2,999", value: "7 Number Size (1,000 Pcs)" }
             ],
             defaultIndex: 0
           }
         ],
         specs: [
           { key: "Brand", val: "TONI Original" },
-          { key: "Packaging", val: "250 Pieces Bulk Pouch Pack" },
-          { key: "Available Sizes", val: "No. 5, No. 7, No. 8 (₹2,999) & No. 10 (₹3,499)" },
+          { key: "Available Sizes & Packaging", val: "No. 8 (500 Pcs - ₹1,499) • No. 5 (1,000 Pcs - ₹1,999) • No. 10 (250 Pcs - ₹1,999) • No. 7 (1,000 Pcs - ₹2,999)" },
           { key: "Type", val: "Wire Puller Slider / Runner" },
-          { key: "Application", val: "Trolley Luggage Bags, Ladies Bags, Backpacks" },
+          { key: "Application", val: "Trolley Luggage Bags, Ladies Bags, Backpacks, Duffle Bags" },
           { key: "Material", val: "High Strength Alloy Metal" },
           { key: "Dispatch", val: "Ready Stock • Pan India Shipping" }
         ],
         getPrice: (state) => {
           const sz = state.runnerSize || "";
-          return sz.includes("10 Number") ? 3499 : 2999;
+          if (sz.includes("7 Number")) return 2999;
+          if (sz.includes("8 Number")) return 1499;
+          if (sz.includes("10 Number")) return 1999;
+          if (sz.includes("5 Number")) return 1999;
+          return 1499;
         },
         ratingScore: 4.9,
         ratingCount: 248,
         reviews: [
-          { name: "Rafiq Tailors", location: "Surat, Gujarat", date: "Verified Purchase • 2 weeks ago", rating: 5, title: "Original TONI Runners — Super Smooth Finish", comment: "Bags aur trolley zip ke liye TONI brand ke sliders best hain. 250 pieces pouch pack me ek bhi defective nahi nikla. Delivery bhi fast mil gayi." },
+          { name: "Rafiq Tailors", location: "Surat, Gujarat", date: "Verified Purchase • 2 weeks ago", rating: 5, title: "Original TONI Runners — Super Smooth Finish", comment: "Bags aur trolley zip ke liye TONI brand ke sliders best hain. Bulk pouch pack me ek bhi defective nahi nikla. Delivery bhi fast mil gayi." },
           { name: "Mahesh Luggage Works", location: "Ahmedabad, Gujarat", date: "Verified Purchase • 1 month ago", rating: 5, title: "Strong wire puller, very heavy-duty", comment: "Wire puller bohot mazboot hai, trolley luggage repairs me perfect fit hota hai. Shehzad bhai ne direct wholesale rate diya." },
           { name: "Pooja Leather Crafts", location: "Mumbai, Maharashtra", date: "Verified Purchase • 3 weeks ago", rating: 4.8, title: "Great quality for ladies purses and bags", comment: "Running No. 5 and No. 8 runner pouches for our boutique bag line. Smooth glide and shine is top grade." }
         ]
