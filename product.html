@@ -449,6 +449,22 @@
       box-shadow: 0 4px 12px rgba(10, 28, 50, 0.2);
     }
 
+    .pill-btn.disabled,
+    .pill-btn:disabled {
+      background: #f1f5f9;
+      border: 1.5px dashed #cbd5e1;
+      color: #94a3b8;
+      cursor: not-allowed;
+      opacity: 0.8;
+      box-shadow: none;
+    }
+
+    .pill-btn.disabled:hover,
+    .pill-btn:disabled:hover {
+      border-color: #cbd5e1;
+      background: #f1f5f9;
+    }
+
     /* Quantity Box */
     .qty-row {
       display: flex;
@@ -1658,12 +1674,12 @@
       "kanam-buttons": {
         id: "kanam-buttons",
         brand: "KANAM BRAND",
-        title: "KANAM Brand Four-Part Metal Snap Buttons for Jackets (3x3, 7x7, 8x8)",
-        desc: "Heavy-duty original KANAM brand metallic four-part snap buttons (press studs) for winter jackets, denim wear, biker jackets, windcheaters, and leather outerwear. Each complete button consists of 4 interlocking precision parts (Cap, Socket, Stud, and Bottom Post). Sold in wholesale gross packaging of 144 complete sets.",
+        title: "KANAM Brand Four-Part Metal Snap Buttons for Jackets (3x3 & 8x8 Available)",
+        desc: "Heavy-duty original KANAM brand metallic four-part snap buttons (press studs) for winter jackets, denim wear, biker jackets, windcheaters, and leather outerwear. Each complete button consists of 4 interlocking precision parts (Cap, Socket, Stud, and Bottom Post). Sold in wholesale gross packaging of 144 complete sets. Currently 3x3 and 8x8 sizes are in stock (7x7 size is temporarily unavailable in market).",
         image: "images/product-kanam-buttons.jpg",
-        basePrice: 650,
-        mrp: 850,
-        discountText: "24% OFF",
+        basePrice: 699,
+        mrp: 899,
+        discountText: "22% OFF",
         deliveryTagText: "🚚 + Delivery Charges",
         deliveryChargeText: "+ Delivery Charges",
         recipientNumber: "919723114370",
@@ -1675,9 +1691,9 @@
             id: "buttonSize",
             label: "1. Select Button Size (1 Gross = 144 Sets)",
             options: [
-              { label: "7x7 Size (Standard Jackets & Outerwear) – ₹650 / Gross", value: "7x7 Size (144 Sets)" },
-              { label: "3x3 Size (Lightweight Jackets & Shirts) – ₹650 / Gross", value: "3x3 Size (144 Sets)" },
-              { label: "8x8 Size (Heavy Winter & Biker Jackets) – ₹650 / Gross", value: "8x8 Size (144 Sets)" }
+              { label: "3x3 Size – Available (₹699 / Gross)", value: "3x3 Size (144 Sets)" },
+              { label: "7x7 Size – Not Available", value: "7x7 Size (Not Available)", disabled: true },
+              { label: "8x8 Size – Available (₹699 / Gross)", value: "8x8 Size (144 Sets)" }
             ],
             defaultIndex: 0
           },
@@ -1695,19 +1711,19 @@
         specs: [
           { key: "Brand", val: "KANAM Original" },
           { key: "Construction", val: "4-Part Complete Set (Cap, Socket, Stud, Post)" },
-          { key: "Available Sizes", val: "3x3, 7x7 (Standard), 8x8" },
+          { key: "Size Availability", val: "3x3 (Available) • 8x8 (Available) • 7x7 (Not Available)" },
           { key: "Packaging Unit", val: "1 Gross (144 Complete 4-Part Sets)" },
-          { key: "1 Gross Price", val: "₹650 INR + Delivery" },
+          { key: "1 Gross Price (All Sizes)", val: "₹699 INR + Delivery" },
           { key: "5 Gross Wholesale Rate", val: "₹2,499 INR + Delivery" },
           { key: "Application", val: "Winter Jackets, Biker Jackets, Denim Outerwear, Leather Wear" },
           { key: "Material", val: "High Tensile Rust-Resistant Brass Metal" },
           { key: "Fitting Method", val: "Manual Die Punch / Machine Press Fit" }
         ],
-        getPrice: (state) => 650,
+        getPrice: (state) => 699,
         ratingScore: 4.9,
         ratingCount: 185,
         reviews: [
-          { name: "Siddiqui Jacket Works", location: "Ahmedabad, Gujarat", date: "Verified Purchase • 4 days ago", rating: 5, title: "Original KANAM snap buttons, excellent grip", comment: "7x7 size KANAM press buttons biker jackets ke liye order kiye the. 4 parts ki fitting ekdum perfect hai aur snap bohot tight lock hota hai. 1 gross me 144 piece pure the." },
+          { name: "Siddiqui Jacket Works", location: "Ahmedabad, Gujarat", date: "Verified Purchase • 4 days ago", rating: 5, title: "Original KANAM snap buttons, excellent grip", comment: "3x3 aur 8x8 size KANAM press buttons jackets ke liye order kiye the. 4 parts ki fitting ekdum perfect hai aur snap bohot tight lock hota hai. 1 gross me 144 piece pure the." },
           { name: "Golden Tailors & Boutique", location: "Surat, Gujarat", date: "Verified Purchase • 2 weeks ago", rating: 4.9, title: "Antique brass finish looks rich and premium", comment: "Outerwear jackets par antique brass finish bohot royal lagti hai. 5 gross pack ₹2,499 me bohot profitable wholesale deal mili. Fast dispatch!" },
           { name: "R. K. Garment Manufacturers", location: "Indore, Madhya Pradesh", date: "Verified Purchase • 3 weeks ago", rating: 5, title: "Rust-free brass metal, machine press friendly", comment: "Die press machine me smoothly punch hote hain, koi cap dent nahi hoti. KANAM brand quality unmatched hai." }
         ]
@@ -1804,16 +1820,21 @@
           sel.options.forEach((opt, idx) => {
             const btn = document.createElement('button');
             btn.type = "button";
-            btn.className = "pill-btn" + (idx === sel.defaultIndex ? " active" : "");
+            btn.className = "pill-btn" + (opt.disabled ? " disabled" : (idx === sel.defaultIndex ? " active" : ""));
             btn.textContent = opt.label;
-            btn.addEventListener('click', () => {
-              pillsWrap.querySelectorAll('.pill-btn').forEach(b => b.classList.remove('active'));
-              btn.classList.add('active');
-              currentState[sel.id] = opt.value;
-              const lbl = document.getElementById("label_" + sel.id);
-              if (lbl) lbl.textContent = opt.value;
-              updatePriceCalculation();
-            });
+            if (opt.disabled) {
+              btn.disabled = true;
+              btn.setAttribute('aria-disabled', 'true');
+            } else {
+              btn.addEventListener('click', () => {
+                pillsWrap.querySelectorAll('.pill-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                currentState[sel.id] = opt.value;
+                const lbl = document.getElementById("label_" + sel.id);
+                if (lbl) lbl.textContent = opt.value;
+                updatePriceCalculation();
+              });
+            }
             pillsWrap.appendChild(btn);
           });
 
